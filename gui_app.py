@@ -647,7 +647,7 @@ class SmartBatchCropApp:
 
         except Exception as e:
             self.batch_processing = False
-            self.root.after(0, lambda: messagebox.showerror("批量处理错误", f"处理过程中出错:\n{str(e)}"))
+            self.root.after(0, lambda e=e: messagebox.showerror("批量处理错误", f"处理过程中出错:\n{str(e)}"))
 
     def get_batch_output_path(self, input_path, output_dir, counter):
         """获取批量处理的输出路径"""
